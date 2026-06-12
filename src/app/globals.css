@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #ffffff;
+  --foreground: #333333;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sun: var(--font-sunflower);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sun), sans-serif;
+  line-height: 1.25;
+  letter-spacing: -0.05em;
+  font-size: 16px;
+  word-break: keep-all;
+}
+
+em,
+address {
+  font-style: normal;
+}
+
+form,
+input,
+select,
+textarea,
+button {
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+legend,
+table caption {
+  display: none;
+}
